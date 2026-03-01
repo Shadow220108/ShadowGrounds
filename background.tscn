@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://c4ytqitavroq2"]
+
+[ext_resource type="Texture2D" uid="uid://cu0auddmw4pp1" path="res://assets/background/0.png" id="1_6i7po"]
+[ext_resource type="Texture2D" uid="uid://n1narq1l2bya" path="res://assets/background/00.png" id="2_e8087"]
+[ext_resource type="Texture2D" uid="uid://corhl5tw2y6at" path="res://assets/background/1.png" id="3_b3bg0"]
+[ext_resource type="Texture2D" uid="uid://defup7njadr44" path="res://assets/background/2.png" id="4_8umsc"]
+[ext_resource type="Texture2D" uid="uid://ccep2431480jr" path="res://assets/background/3.png" id="5_7kmkt"]
+[ext_resource type="Texture2D" uid="uid://2x5atydqy2f1" path="res://assets/background/4.png" id="6_livpj"]
+[ext_resource type="Texture2D" uid="uid://osfm36soihb4" path="res://assets/background/5.png" id="7_v7pi8"]
+[ext_resource type="Texture2D" uid="uid://bshkndstdknsf" path="res://assets/background/7ForeGround.png" id="8_bho85"]
+[ext_resource type="Texture2D" uid="uid://hdigh5t7bdea" path="res://assets/background/BlackLight.png" id="9_nk35r"]
+[ext_resource type="Texture2D" uid="uid://dxnn1kwt75s21" path="res://assets/background/BlueLight.png" id="10_rrgcq"]
+[ext_resource type="Texture2D" uid="uid://cfj5r62aqmqxq" path="res://assets/background/6.png" id="11_bxuum"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=956381889]
+
+[node name="0" type="Sprite2D" parent="." unique_id=1069821806]
+position = Vector2(-2, -1)
+texture = ExtResource("1_6i7po")
+
+[node name="00" type="Sprite2D" parent="." unique_id=1519220146]
+position = Vector2(5, 2)
+texture = ExtResource("2_e8087")
+
+[node name="1" type="Sprite2D" parent="." unique_id=1229488601]
+position = Vector2(5, 2)
+texture = ExtResource("3_b3bg0")
+
+[node name="2" type="Sprite2D" parent="." unique_id=2030021749]
+position = Vector2(54, 0)
+texture = ExtResource("4_8umsc")
+
+[node name="3" type="Sprite2D" parent="." unique_id=343936923]
+position = Vector2(-184, -1)
+texture = ExtResource("5_7kmkt")
+
+[node name="4" type="Sprite2D" parent="." unique_id=415945065]
+position = Vector2(-171, 11)
+texture = ExtResource("6_livpj")
+
+[node name="5" type="Sprite2D" parent="." unique_id=913345618]
+position = Vector2(-13, 0)
+texture = ExtResource("7_v7pi8")
+
+[node name="7ForeGround" type="Sprite2D" parent="." unique_id=2061637100]
+position = Vector2(-47, 2)
+texture = ExtResource("8_bho85")
+
+[node name="BlackLight" type="Sprite2D" parent="." unique_id=2031921980]
+position = Vector2(-15, 5)
+texture = ExtResource("9_nk35r")
+
+[node name="BlueLight" type="Sprite2D" parent="." unique_id=1181272521]
+position = Vector2(-45, 5)
+texture = ExtResource("10_rrgcq")
+
+[node name="6" type="Sprite2D" parent="." unique_id=549145791]
+position = Vector2(-40, -6)
+texture = ExtResource("11_bxuum")

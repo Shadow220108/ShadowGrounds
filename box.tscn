@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c3e5oelf0hr38"]
+
+[ext_resource type="Texture2D" uid="uid://ku3wpj28ac0k" path="res://assets/Brown Crates 1.png" id="1_g2tbl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2tbl"]
+size = Vector2(15, 17)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1609909797]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1938117888]
+texture = ExtResource("1_g2tbl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=768989648]
+shape = SubResource("RectangleShape2D_g2tbl")
